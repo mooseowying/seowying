@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seowying.vercel.app/sitemap.xml
+Sitemap: https://seowying.com/sitemap.xml
